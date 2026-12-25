@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List - Kais Nasser</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="lien-retour" href="../index.html">Retour à l'accueil</a>
+        </nav>
+        <h1>Gestionnaire de Tâches (To-Do List)</h1>
+        <p>Ajoutez, filtrez, modifiez et suivez vos tâches quotidiennes.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Nouvelle tâche</h2>
+            <form id="form-tache" name="formTache" action="#" method="post">
+                <label for="champ-tache">Intitulé de la tâche :</label>
+                <input type="text" id="champ-tache" name="tache" placeholder="Ex : Réviser le cours DOM">
+                <button type="submit" id="btn-ajouter" class="btn-principal">Ajouter</button>
+            </form>
+            <p id="message-erreur"></p>
+        </section>
+
+        <section>
+            <h2>Liste des tâches</h2>
+            <p id="compteur-taches">Tâches restantes : 0</p>
+
+            <div class="zone-filtres">
+                <button type="button" id="filtre-toutes" class="btn-filtre">Toutes</button>
+                <button type="button" id="filtre-actives" class="btn-filtre">Actives</button>
+                <button type="button" id="filtre-terminees" class="btn-filtre">Terminées</button>
+            </div>
+
+            <ul id="liste-taches"></ul>
+            <p id="message-vide">Aucune tâche à afficher.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Réalisé par Kais Nasser — Filière BI — ESEN La Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

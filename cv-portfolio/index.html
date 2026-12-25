@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV / Portfolio — Kais Nasser</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigation principale">
+      <a class="brand" href="#top">KN</a>
+      <ul class="nav-links">
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button type="button" id="theme-toggle" class="btn-secondary">Mode sombre</button>
+    </nav>
+
+    <section id="profil" class="hero">
+      <div class="avatar" aria-hidden="true">KN</div>
+      <div>
+        <h1>Kais Nasser</h1>
+        <p class="role">Étudiant en Business Intelligence (BI) — ESEN La Manouba</p>
+        <p class="bio">Passionné par l'analyse de données, les systèmes d'information, SQL, Python et le développement web front-end.</p>
+      </div>
+    </section>
+  </header>
+
+  <main class="container">
+    <section id="formation" class="card">
+      <h2>Formation</h2>
+      <article class="item">
+        <h3>Licence en Business Computing — Spécialité Business Intelligence (BI)</h3>
+        <p class="meta">ESEN La Manouba • 2025 – Présent</p>
+        <p>Bases de données relationnelles (SQL), statistiques, aide à la décision, modélisation des systèmes d'information et programmation web.</p>
+      </article>
+      <article class="item">
+        <h3>Baccalauréat</h3>
+        <p class="meta">Lycée Secondaire • Mention Bien</p>
+      </article>
+    </section>
+
+    <section id="experiences" class="card">
+      <h2>Expériences &amp; Stages</h2>
+      <article class="item">
+        <h3>Projets académiques &amp; travaux pratiques Web</h3>
+        <p class="meta">ESEN La Manouba • 2026</p>
+        <p>Développement d'interfaces web responsives et d'applications interactives en HTML5, CSS3 et JavaScript natif déployées sur GitHub Pages.</p>
+      </article>
+      <article class="item">
+        <h3>Stage d'initiation en informatique</h3>
+        <p class="meta">Entreprise partenaire • Été 2026</p>
+        <p>Découverte de la gestion de bases de données internes, mise à jour de pages intranet HTML/CSS et rédaction de rapports de suivi.</p>
+      </article>
+    </section>
+
+    <section id="competences" class="card">
+      <h2>Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-head"><span>HTML5 / CSS3</span><span>85%</span></div>
+          <div class="bar"><div class="fill" data-level="85"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>JavaScript (DOM)</span><span>75%</span></div>
+          <div class="bar"><div class="fill" data-level="75"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>SQL &amp; Modélisation</span><span>80%</span></div>
+          <div class="bar"><div class="fill" data-level="80"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>Python / BI &amp; Excel</span><span>75%</span></div>
+          <div class="bar"><div class="fill" data-level="75"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="card">
+      <h2>Projets</h2>
+      <ul class="project-list">
+        <li><a href="../convertisseur/index.html">Convertisseur d'unités</a></li>
+        <li><a href="../todo-list/index.html">Application To-Do List</a></li>
+        <li><a href="../restaurant/index.html">Site vitrine Restaurant</a></li>
+        <li><a href="../pierre-feuille-ciseaux/index.html">Jeu Pierre-Feuille-Ciseaux</a></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" required>
+        </div>
+        <div class="field">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Envoyer</button>
+        <p id="form-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="../index.html">← Retour à l'accueil du TP</a>
+    <button type="button" id="back-to-top" class="btn-secondary">Retour en haut</button>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

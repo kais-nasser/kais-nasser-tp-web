@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur d'unités et de devises - Kais Nasser</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="lien-retour" href="../index.html">Retour à l'accueil</a>
+        </nav>
+        <h1>Convertisseur d'unités et de devises</h1>
+        <p>Convertissez instantanément longueurs, masses, températures et devises.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Paramètres de conversion</h2>
+            <form id="form-convertisseur" name="convertisseur" action="#" method="post">
+                <p>
+                    <label for="categorie">Catégorie :</label>
+                    <select id="categorie" name="categorie">
+                        <option value="longueur">Longueur</option>
+                        <option value="masse">Masse</option>
+                        <option value="temperature">Température</option>
+                        <option value="devises">Devises (TND, EUR, USD, GBP)</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="valeur">Valeur à convertir :</label>
+                    <input type="text" id="valeur" name="valeur" placeholder="Ex : 100">
+                </p>
+
+                <p>
+                    <label for="unite-depart">Unité de départ :</label>
+                    <select id="unite-depart" name="unite_depart"></select>
+                </p>
+
+                <p class="zone-boutons">
+                    <button type="button" id="btn-inverser" class="btn-inverser">Inverser les unités</button>
+                </p>
+
+                <p>
+                    <label for="unite-arrivee">Unité d'arrivée :</label>
+                    <select id="unite-arrivee" name="unite_arrivee"></select>
+                </p>
+
+                <p class="zone-boutons">
+                    <button type="submit" class="btn-convertir">Convertir</button>
+                    <button type="reset" id="btn-effacer" class="btn-reset">Effacer</button>
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>Résultat</h2>
+            <p id="zone-resultat">Saisissez une valeur numérique pour obtenir le résultat.</p>
+            <p id="zone-erreur"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Réalisé par Kais Nasser — Filière BI — ESEN La Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Dar Carthage - Kais Nasser</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="entete-barre">
+            <h1 class="logo">Dar Carthage</h1>
+            <button type="button" id="btn-menu" class="btn-menu">Menu</button>
+        </div>
+        <nav id="menu-principal">
+            <ul class="nav-liens">
+                <li><a href="../index.html">Accueil TP</a></li>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#carte">Carte des plats</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Accueil : texte positionné sur image -->
+        <section id="accueil" class="banniere">
+            <img src="images/banniere.jpg" alt="Salle du restaurant Dar Carthage" class="img-banniere">
+            <div class="banniere-texte">
+                <h2>Saveurs authentiques de Tunisie</h2>
+                <p>Cuisine maison préparée chaque jour avec des produits frais.</p>
+                <a class="btn-reserver" href="#reservation">Réserver une table</a>
+            </div>
+        </section>
+
+        <!-- Section Carte des plats -->
+        <section id="carte">
+            <h2>Notre carte des plats</h2>
+            <div class="liste-plats">
+                <article class="carte-plat">
+                    <img src="images/couscous.jpg" alt="Couscous royal tunisien">
+                    <h3>Couscous Royal</h3>
+                    <p>Semoule fine, légumes de saison et viande mijotée aux épices douces.</p>
+                    <p class="prix">24 DT</p>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/brik.jpg" alt="Brik à l'oeuf et au thon">
+                    <h3>Brik à l'œuf et au thon</h3>
+                    <p>Feuille de malsouka croustillante, thon, persil, câpres et œuf coulant.</p>
+                    <p class="prix">7 DT</p>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/grillade.jpg" alt="Daurade grillée">
+                    <h3>Daurade grillée</h3>
+                    <p>Poisson frais grillé au feu de bois, servi avec salade méchouia et frites.</p>
+                    <p class="prix">32 DT</p>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/ojja.jpg" alt="Ojja aux fruits de mer">
+                    <h3>Ojja aux crevettes</h3>
+                    <p>Sauce tomate parfumée à l'harissa douce, poivrons et crevettes fraîches.</p>
+                    <p class="prix">26 DT</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="apropos" class="zone-apropos">
+            <h2>À propos de Dar Carthage</h2>
+            <img src="images/couscous.jpg" alt="Plat traditionnel préparé au restaurant" class="img-flottante">
+            <p>
+                Fondé à La Manouba, le restaurant <strong>Dar Carthage</strong> perpétue les recettes
+                traditionnelles tunisiennes dans une ambiance conviviale et familiale.
+            </p>
+            <p>
+                Tous nos plats sont préparés sur place le matin même à partir d'ingrédients locaux
+                soigneusement sélectionnés.
+            </p>
+        </section>
+
+        <!-- Section Réservation -->
+        <section id="reservation">
+            <h2>Réserver une table</h2>
+            <form id="form-reservation" name="reservation" action="#" method="post">
+                <p>
+                    <label for="nom-client">Nom complet :</label>
+                    <input type="text" id="nom-client" name="nom_client">
+                </p>
+                <p>
+                    <label for="date-resa">Date de réservation :</label>
+                    <input type="date" id="date-resa" name="date_resa">
+                </p>
+                <p>
+                    <label for="nb-personnes">Nombre de personnes (1 à 20) :</label>
+                    <input type="number" id="nb-personnes" name="nb_personnes" value="2">
+                </p>
+                <p>
+                    <button type="submit" class="btn-valider">Confirmer la réservation</button>
+                    <button type="reset" id="btn-reset-resa" class="btn-secondaire">Annuler</button>
+                </p>
+                <p id="message-reservation"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Horaires et coordonnées</h2>
+        <p>Ouvert du mardi au dimanche : 12h00 - 15h30 et 19h00 - 23h30</p>
+        <p>Adresse : Avenue de la République, La Manouba — Tél : +216 71 000 000</p>
+        <p>Site réalisé par Kais Nasser — Filière BI</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

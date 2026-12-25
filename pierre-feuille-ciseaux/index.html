@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu Pierre-Feuille-Ciseaux - Kais Nasser</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="lien-retour" href="../index.html">Retour à l'accueil</a>
+        </nav>
+        <h1>Jeu Pierre - Feuille - Ciseaux</h1>
+        <p>Affrontez l'ordinateur : le premier à atteindre 5 points remporte la partie.</p>
+    </header>
+
+    <main>
+        <!-- Tableau des scores -->
+        <section id="zone-scores">
+            <h2>Tableau des scores</h2>
+            <div class="tablecontainer">
+                <table>
+                    <tr>
+                        <th>Joueur</th>
+                        <th>Ordinateur</th>
+                        <th>Manches jouées</th>
+                    </tr>
+                    <tr>
+                        <td id="score-joueur">0</td>
+                        <td id="score-ordi">0</td>
+                        <td id="nb-manches">0</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- Boutons de choix du joueur -->
+        <section id="zone-jeu">
+            <h2>Faites votre choix</h2>
+            <div class="boutons-choix">
+                <button type="button" id="btn-pierre" class="btn-choix">Pierre</button>
+                <button type="button" id="btn-feuille" class="btn-choix">Feuille</button>
+                <button type="button" id="btn-ciseaux" class="btn-choix">Ciseaux</button>
+            </div>
+        </section>
+
+        <!-- Affichage du résultat et réinitialisation -->
+        <section id="zone-resultat">
+            <h2>Résultat de la manche</h2>
+            <p id="affichage-choix">Choisissez Pierre, Feuille ou Ciseaux pour commencer.</p>
+            <p id="affichage-resultat"></p>
+
+            <!-- Panneau masqué par défaut (affiché à 5 points) -->
+            <div id="panneau-fin">
+                <p id="message-fin"></p>
+            </div>
+
+            <button type="button" id="btn-rejouer" class="btn-reset">Rejouer / Réinitialiser</button>
+        </section>
+
+        <!-- Historique des manches (Bonus) -->
+        <section id="zone-historique">
+            <h2>Historique des manches</h2>
+            <ol id="liste-historique"></ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Réalisé par Kais Nasser — Filière BI — ESEN La Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

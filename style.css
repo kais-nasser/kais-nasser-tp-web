@@ -1,0 +1,70 @@
+/* Style général de la page d'accueil */
+body {
+    font-family: verdana;
+    background-color: #f4f6f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header > h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Liste sans puces */
+ul.liste-projets {
+    list-style-type: none;
+    margin: 20px 0 0 0;
+    padding: 0;
+}
+
+ul.liste-projets li {
+    margin: 10px 0;
+}
+
+/* Lien stylisé en bouton (ordre LVHA) */
+a.btn-lien:link, a.btn-lien:visited {
+    background-color: white;
+    color: #1e3a8a;
+    border: 2px solid #1e3a8a;
+    padding: 12px 24px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    width: 80%;
+    max-width: 420px;
+}
+
+a.btn-lien:hover, a.btn-lien:active {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #475569;
+    font-size: 0.9rem;
+}

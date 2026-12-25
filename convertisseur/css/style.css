@@ -1,0 +1,141 @@
+body {
+    font-family: verdana;
+    background-color: #f4f6f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px 15px;
+}
+
+header > h1 {
+    margin: 12px 0 6px 0;
+    font-size: 1.7rem;
+}
+
+nav {
+    text-align: left;
+    max-width: 680px;
+    margin: auto;
+}
+
+a.lien-retour:link, a.lien-retour:visited {
+    background-color: white;
+    color: #1e3a8a;
+    padding: 8px 14px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+a.lien-retour:hover, a.lien-retour:active {
+    background-color: #dbeafe;
+}
+
+main {
+    max-width: 680px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+section > h2 {
+    margin-top: 0;
+    color: #1e3a8a;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 96%;
+    padding: 9px;
+    border: 1px solid #94a3b8;
+    font-family: verdana;
+    font-size: 0.95rem;
+}
+
+.zone-boutons {
+    text-align: center;
+}
+
+.btn-inverser, .btn-convertir, .btn-reset {
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 4px;
+    display: inline-block;
+}
+
+.btn-inverser {
+    background-color: white;
+    color: #1e3a8a;
+    border: 2px solid #1e3a8a;
+}
+
+.btn-inverser:hover {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+.btn-convertir {
+    background-color: #04AA6D;
+    color: white;
+    border: 2px solid #04AA6D;
+}
+
+.btn-convertir:hover {
+    background-color: white;
+    color: #04AA6D;
+}
+
+.btn-reset {
+    background-color: #dc2626;
+    color: white;
+    border: 2px solid #dc2626;
+}
+
+.btn-reset:hover {
+    background-color: white;
+    color: #dc2626;
+}
+
+#zone-resultat {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    text-align: center;
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    padding: 15px;
+}
+
+#zone-erreur {
+    color: #dc2626;
+    font-weight: bold;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #475569;
+    font-size: 0.9rem;
+}
